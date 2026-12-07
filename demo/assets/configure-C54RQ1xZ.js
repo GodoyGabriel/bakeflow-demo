@@ -1,1 +1,0 @@
-export{t as ownerToken,n as startSyncEngine}from"./configure-BZW0S9tm.js";
