@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#244B3D" />
+    <meta name="description" content="Costos, menú, pedidos, producción y compras para pequeños negocios gastronómicos." />
+    <title>BakeFlow</title>
+    <meta name="robots" content="noindex" />
+    <script>
+      // The classic demo shares this origin with /demo/: keep its storage under its own prefix so the two never mix.
+      (function () {
+        var P = 'bakeflow-clasica:';
+        var s = Storage.prototype, get = s.getItem, set = s.setItem, remove = s.removeItem, key = s.key;
+        s.getItem = function (k) { return get.call(this, P + k); };
+        s.setItem = function (k, v) { return set.call(this, P + k, v); };
+        s.removeItem = function (k) { return remove.call(this, P + k); };
+        s.clear = function () {
+          for (var i = this.length - 1; i >= 0; i--) { var k = key.call(this, i); if (k && k.indexOf(P) === 0) remove.call(this, k); }
+        };
+      })();
+    </script>
+    <script type="module" crossorigin src="./assets/index-CIUsy29t.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-Bh1yz0Bl.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
