@@ -8,14 +8,20 @@
     <meta name="theme-color" content="#244B3D" />
     <meta name="description" content="Costos, menú, pedidos, producción y compras para pequeños negocios gastronómicos." />
     <title>BakeFlow</title>
-    <script type="module" crossorigin src="./assets/index-D0GDgpUR.js"></script>
-    <link rel="modulepreload" crossorigin href="./assets/port-nrS99YPr.js">
-    <link rel="modulepreload" crossorigin href="./assets/react-DEtpFrr-.js">
-    <link rel="modulepreload" crossorigin href="./assets/ownerAuth-BCY80j06.js">
-    <link rel="modulepreload" crossorigin href="./assets/OwnersSection-DzxRuc_L.js">
+    <!-- Applies the saved theme before the first paint, so dark mode never flashes light on load (#176). The app saves it under
+         "bakeflow:theme" (src/app/hooks.ts) and re-applies it once its data is read. It also paints the background and color
+         scheme, because the Vite dev server injects the stylesheet only after the first frames (defaults as in src/index.css).
+         Its hash is in vercel.json's script-src. -->
+    <script>(function(){var s={};try{s=JSON.parse(localStorage.getItem('bakeflow:theme')||'null')||{}}catch(e){}try{var m=s.theme==='dark'||s.theme==='light'?s.theme:matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light',r=document.documentElement,v=s[m];r.setAttribute('data-theme',m);r.style.colorScheme=m;r.style.backgroundColor='var(--bg, '+(m==='dark'?'#0e0e10':'#fafafa')+')';if(v&&typeof v==='object')for(var k in v)if(typeof v[k]==='string')r.style.setProperty(k,v[k])}catch(e){}})()</script>
+    <script type="module" crossorigin src="./assets/index-Bvm0cVXy.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-P2Xu9kJm.js">
+    <link rel="modulepreload" crossorigin href="./assets/port-Bv34TzSZ.js">
+    <link rel="modulepreload" crossorigin href="./assets/react-sswKxeyi.js">
+    <link rel="modulepreload" crossorigin href="./assets/ownerAuth-CgQ5KceK.js">
+    <link rel="modulepreload" crossorigin href="./assets/OwnersSection-CyMkoa-p.js">
     <link rel="modulepreload" crossorigin href="./assets/preload-helper-DUTjbZNf.js">
-    <link rel="modulepreload" crossorigin href="./assets/configure-BsgPi1n_.js">
-    <link rel="stylesheet" crossorigin href="./assets/index-mI14vGPP.css">
+    <link rel="modulepreload" crossorigin href="./assets/configure-4TS-f-zU.js">
+    <link rel="stylesheet" crossorigin href="./assets/index-hmUYr3VA.css">
   <link rel="manifest" href="./manifest.webmanifest"></head>
   <body>
     <div id="root"></div>
