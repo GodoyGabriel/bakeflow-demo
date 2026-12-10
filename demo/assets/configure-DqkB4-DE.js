@@ -1,1 +1,0 @@
-export{t as ownerToken,n as startSyncEngine}from"./configure-DoG1VL3H.js";
