@@ -1,0 +1,1 @@
+export{t as ownerToken,n as startSyncEngine}from"./configure-DCM20kPn.js";
