@@ -1,1 +1,0 @@
-export{t as ownerToken,n as startSyncEngine}from"./configure-DE3AY-lD.js";
