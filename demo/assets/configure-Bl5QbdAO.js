@@ -1,1 +1,0 @@
-export{t as ownerToken,n as startSyncEngine}from"./configure-BgbhB5Ej.js";
