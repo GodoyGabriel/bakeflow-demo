@@ -1,1 +1,0 @@
-export{i as ownerAuthClient}from"./ownerAuth-D6qIF0A_.js";
